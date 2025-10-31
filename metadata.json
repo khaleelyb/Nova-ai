@@ -1,0 +1,7 @@
+{
+  "name": "Nova - AI Girlfriend Call",
+  "description": "Experience an interactive, real-time voice call with Nova, your AI girlfriend, powered by the Gemini Live API. Answer the call and start a conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
